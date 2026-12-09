@@ -9,7 +9,7 @@ The aim is to design and simulate a 2:1 multiplexer (MUX) using Synopsys EDA too
 ### Synopsys EDA Suite
 - Synopsys Custom Compiler – For CMOS schematic design.
 - Synopsys PrimeWave Design Environment – For simulation setup and waveform analysis.
-- Synopsys PrimeSim HSPICE / PrimeSim – For circuit simulation and analysis.
+- Synopsys PrimeSim HSPICE / PrimeSim – For circuit simulation and analysis..
 
 ### Process Design Kit (PDK)
 - CMOS technology library (e.g., 180nm, 45nm node)  
